@@ -1,0 +1,28 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated research output
+research_output.txt
+
+# VS Code settings
+.vscode/
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
